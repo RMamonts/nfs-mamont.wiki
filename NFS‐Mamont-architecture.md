@@ -7,6 +7,36 @@ TODO!
 TODO!
 
 ## Pipiline
-<img alt="architecture" src="https://github.com/user-attachments/assets/8a19f16c-2f9e-4d11-ada1-9bb52fba620b" />
+
+Pipeline idea, no channel for NULL yet
+```mermaid
+graph TB
+    subgraph "Connection"
+        direction LR
+        RT[ReadTask]
+        VFS[VfsTask]
+        WT[WriteTask]
+    end
+
+    subgraph "Global Tasks"
+        MT[MountTask]
+    end
+
+
+
+    RT -->|Mount Operations  - ch 4| MT
+    RT -->|NFS Operations - ch 1| VFS
+
+    MT -->|Mount Responses - ch 2 | WT
+    VFS -->|NFS Responses - ch 2| WT
+
+    RT -->|NULL - ch 3| WT
+    
+    linkStyle 0 stroke:red,stroke-width:2px;
+    linkStyle 1 stroke:blue,stroke-width:2px;
+    linkStyle 2 stroke:green,stroke-width:2px;
+    linkStyle 3 stroke:green,stroke-width:2px;
+    linkStyle 4 stroke:orange,stroke-width:2px;
+ ```
 
 TODO!
