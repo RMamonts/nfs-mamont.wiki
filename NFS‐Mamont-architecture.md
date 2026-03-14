@@ -30,13 +30,13 @@ graph TB
     MT -->|Mount Responses - ch 2 | WT
     VFS -->|NFS Responses - ch 2| WT
 
-    RT -->|NULL - ch 3| WT
+    RT -->|NULL - ch 2| WT
     
     linkStyle 0 stroke:red,stroke-width:2px;
     linkStyle 1 stroke:blue,stroke-width:2px;
     linkStyle 2 stroke:green,stroke-width:2px;
     linkStyle 3 stroke:green,stroke-width:2px;
-    linkStyle 4 stroke:orange,stroke-width:2px;
+    linkStyle 4 stroke:green,stroke-width:2px;
  ```
 
 TODO!
