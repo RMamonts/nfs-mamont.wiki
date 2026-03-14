@@ -1,8 +1,14 @@
 ## Modules
 
+### Allocator
+
 TODO!
 
-## General
+### Parser
+
+TODO!
+
+### Serializer
 
 TODO!
 
@@ -38,5 +44,19 @@ graph TB
     linkStyle 3 stroke:green,stroke-width:2px;
     linkStyle 4 stroke:green,stroke-width:2px;
  ```
+
+### ReadTask
+
+TODO!
+
+### VfsTask
+
+TODO!
+
+### WriteTask
+
+TODO!
+
+### MountTask
 
 TODO!
