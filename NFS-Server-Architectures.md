@@ -93,8 +93,6 @@ graph LR
 
 Used by `nfs-ganesha` over a FUSE backend. The NFS daemon receives TCP via `recv()` syscall, parses RPC/XDR itself, and uses a FUSE-mounted FS for storage access. This results in **three kernel ↔ user boundaries** for one operation (TCP recv, FUSE to userspace, FUSE back, TCP send). Flexible, but higher latency.
 
-> My thesis could use this architecture, but the main idea is described in the next section.
-
 ```mermaid
 graph LR
     subgraph Client["NFS Client"]
@@ -215,4 +213,4 @@ graph LR
     style US fill:#e8f5e9,stroke:#2e7d32
 ```
 
-However, this approach has the downside that if the NFS server process crashes, the application relying on it may be affected (worse than a kernel crash but better than rebooting the whole machine). Therefore the server must be engineered with high reliability.
+However, this approach has the downside that if the NFS server process crashes, the application relying on it may be affected (worse than a kernel crash but better than rebooting the whole machine). Therefore, the server must be engineered with high reliability.
