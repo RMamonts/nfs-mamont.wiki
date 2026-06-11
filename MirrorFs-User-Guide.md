@@ -78,6 +78,11 @@ also nconnect option can be added
 sudo mount -v -t nfs -o nconnect=N,vers=3,tcp,proto=tcp,port=<PORT>,mountport=<PORT>,nolock <ADDR>:<EXPORT> <LOCAL_MOUNTPOINT>
 ```
 
-
+Params:
+- EXPORT -entity from toml paths array
+- PORT - from starting server param
+- LOCAL_MOUNTPOINT - local folder
+- ADDR - address of remote machine with running nfs server
+- N - number of tcp connections per one user
 
 
